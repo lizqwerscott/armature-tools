@@ -1,0 +1,15 @@
+schema_version = "1.0.0"
+
+# Armature Tools Blender Plugin
+id = "armature_tools"
+version = "0.1.0"
+name = "Armature Tools"
+tagline = "A set of utilities for working with armatures in Blender"
+maintainer = "lizqwerscott@163.com"
+type = "add-on"
+website = "https://github.com/lizqwerscott/armature-tools"
+tags = ["3D View", "Modeling", "Mesh", "Object"]
+blender_version_min = "5.1.0"
+license = [
+  "SPDX:MIT",
+]
